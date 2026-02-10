@@ -2,84 +2,84 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Ish Sharma</title>
-    <link>//localhost:54839/</link>
+    <link>//localhost:1313/</link>
     <description>Recent content on Ish Sharma</description>
     <image>
-      <url>//localhost:54839/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
-      <link>//localhost:54839/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
+      <url>//localhost:1313/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
+      <link>//localhost:1313/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
     </image>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Apr 2025 00:00:00 +0530</lastBuildDate><atom:link href="//localhost:54839/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 01 Apr 2025 00:00:00 +0530</lastBuildDate><atom:link href="//localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Quantum-Based Prognostic Modeling in Healthcare</title>
-      <link>//localhost:54839/projects/quantum-prognostic/</link>
+      <link>//localhost:1313/projects/quantum-prognostic/</link>
       <pubDate>Tue, 01 Apr 2025 00:00:00 +0530</pubDate>
       
-      <guid>//localhost:54839/projects/quantum-prognostic/</guid>
+      <guid>//localhost:1313/projects/quantum-prognostic/</guid>
       <description>Bachelor&amp;#39;s thesis project focused on developing modular variational quantum classifiers (VQCs) for analysis of heterogeneous clinical modalities.</description>
     </item>
     
     <item>
       <title>JARVIS – Autonomous OS-Integrated AI Assistant</title>
-      <link>//localhost:54839/projects/jarvis/</link>
+      <link>//localhost:1313/projects/jarvis/</link>
       <pubDate>Wed, 01 Jan 2025 00:00:00 +0530</pubDate>
       
-      <guid>//localhost:54839/projects/jarvis/</guid>
+      <guid>//localhost:1313/projects/jarvis/</guid>
       <description>JARVIS is a local-first autonomous AI assistant capable of interacting with the operating system using keyboard, mouse, screen, microphone, and audio output.</description>
     </item>
     
     <item>
       <title>Autonomous Rover for Real-Time Gas Detection</title>
-      <link>//localhost:54839/projects/autonomous-rover/</link>
+      <link>//localhost:1313/projects/autonomous-rover/</link>
       <pubDate>Sun, 01 Sep 2024 00:00:00 +0530</pubDate>
       
-      <guid>//localhost:54839/projects/autonomous-rover/</guid>
+      <guid>//localhost:1313/projects/autonomous-rover/</guid>
       <description>Autonomous rover system for real-time gas hazard monitoring in mining environments, integrating IoT and ML models.</description>
     </item>
     
     <item>
       <title>FitVision: AI-based Fitness Assistant</title>
-      <link>//localhost:54839/projects/fitvision/</link>
+      <link>//localhost:1313/projects/fitvision/</link>
       <pubDate>Mon, 01 Jul 2024 00:00:00 +0530</pubDate>
       
-      <guid>//localhost:54839/projects/fitvision/</guid>
+      <guid>//localhost:1313/projects/fitvision/</guid>
       <description>FitVision is a computer vision-based fitness tracking app using machine learning to analyze workout posture and provide real-time corrective feedback.</description>
     </item>
     
     <item>
       <title>About Me</title>
-      <link>//localhost:54839/about/</link>
+      <link>//localhost:1313/about/</link>
       <pubDate>Sat, 10 Feb 2024 00:00:00 +0530</pubDate>
       
-      <guid>//localhost:54839/about/</guid>
+      <guid>//localhost:1313/about/</guid>
       <description>About Ish Sharma - Data &amp;amp; AI Engineer</description>
     </item>
     
     <item>
       <title>SkinSprite - Skin Health and Care Assistant </title>
-      <link>//localhost:54839/projects/skinsprite/</link>
+      <link>//localhost:1313/projects/skinsprite/</link>
       <pubDate>Sun, 01 Oct 2023 00:00:00 +0530</pubDate>
       
-      <guid>//localhost:54839/projects/skinsprite/</guid>
+      <guid>//localhost:1313/projects/skinsprite/</guid>
       <description>SkinSprite is an AI-driven Personal Skin Health Assistant for precise diagnosis of skin diseases using image uploads.</description>
     </item>
     
     <item>
       <title>Infographics</title>
-      <link>//localhost:54839/infographics/</link>
+      <link>//localhost:1313/infographics/</link>
       <pubDate>Sat, 09 Apr 2022 23:15:00 +0700</pubDate>
       
-      <guid>//localhost:54839/infographics/</guid>
+      <guid>//localhost:1313/infographics/</guid>
       <description>&lt;p&gt;I also create hand-drawn infographics and illustrations to summarize the key concepts in data science, machine learning and bioinformatics.&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>How to master Streamlit for Data Science</title>
-      <link>//localhost:54839/blogs/how-to-master-streamlit-for-data-science/</link>
+      <link>//localhost:1313/blogs/how-to-master-streamlit-for-data-science/</link>
       <pubDate>Fri, 08 Apr 2022 23:15:00 +0700</pubDate>
       
-      <guid>//localhost:54839/blogs/how-to-master-streamlit-for-data-science/</guid>
+      <guid>//localhost:1313/blogs/how-to-master-streamlit-for-data-science/</guid>
       <description>&lt;h1 id=&#34;preview&#34;&gt;Preview&lt;/h1&gt;
 &lt;h2 id=&#34;the-essential-streamlit-for-all-your-data-science-needs&#34;&gt;The essential Streamlit for all your data science needs&lt;/h2&gt;
 &lt;p&gt;To build a web app you’d typically use such Python web frameworks as Django and Flask. But the steep learning curve and the big time investment for implementing these apps present a major hurdle.&lt;/p&gt;
@@ -89,10 +89,10 @@
     
     <item>
       <title>What Is Bioinformatics</title>
-      <link>//localhost:54839/blogs/what-is-bioinformatics/</link>
+      <link>//localhost:1313/blogs/what-is-bioinformatics/</link>
       <pubDate>Sun, 03 Apr 2022 23:15:00 +0700</pubDate>
       
-      <guid>//localhost:54839/blogs/what-is-bioinformatics/</guid>
+      <guid>//localhost:1313/blogs/what-is-bioinformatics/</guid>
       <description>&lt;h1 id=&#34;introduction&#34;&gt;Introduction&lt;/h1&gt;
 &lt;p&gt;So you probably have heard of the term Bioinformatics before, but did not get the chance to learn more about what it is and what it can do.&lt;/p&gt;
 &lt;p&gt;In this article, I will be giving you a brief high-level overview of this exciting field of Bioinformatics. Thus, the article will be comprehensible to those coming from biology or computer backgrounds alike.&lt;/p&gt;
@@ -101,10 +101,10 @@
     
     <item>
       <title>My 1st post</title>
-      <link>//localhost:54839/page/</link>
+      <link>//localhost:1313/page/</link>
       <pubDate>Tue, 15 Sep 2020 11:30:03 +0000</pubDate>
       
-      <guid>//localhost:54839/page/</guid>
+      <guid>//localhost:1313/page/</guid>
       <description>Desc Text.</description>
     </item>
     
